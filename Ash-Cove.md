@@ -10,4 +10,4 @@ _As you pass down the old path you slowly approach the dark maw of the rocky out
 _Soft padded thuds echo off the walls as the party travels move forward with their exploration, the cave's path closes quickly and unnaturally, multiple beams appear to have fallen in an apparent cave-in, now leaving just a narrow passage further into the depths._
 
 ### Rickety Bridge
-_
+_A massive chasm tears through the cavern, linking the two points resides only a partially rotted wooden bridge, some of the planks are missing, likely having been swept away in the shallow river below. 
