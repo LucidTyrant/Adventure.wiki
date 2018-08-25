@@ -1,1 +1,5 @@
-Welcome to the LucidTyrant wiki!
+# World
+
+# History
+
+# 
