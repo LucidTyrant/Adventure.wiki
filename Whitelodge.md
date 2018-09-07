@@ -3,8 +3,11 @@ Population: 2,581, Size: 42 acres
 Wealth: 387,150 gp. Max value for sale: 852 gp. Max pawn value: 4,517 gp
 Demographics: Human (79%), Halfling (9%), Elf (5%), Dwarf (3%), Gnome (2%), Half-Elf (1%), Half-Orc (1%)
 # Blurb
-Whitelodge is built nearby an important tomb or graveyard, and is known for having tough warriors. The ruler is fair and just, respected by the populace. Half-Orc oppress the majority races.
+Whitelodge is built nearby an important tomb or graveyard, and is known for having tough warriors. The ruler is fair and just, respected by the populace.
 
+### The Bubbling Cauldron
+
+_The single story building is constructed of stone and wood, the a small stairway leads to the front door above which a signs sways. Inscribed upon it is the image of a black pot with green vapors coming from within, several bottles of various colors have also been painted on with the words "The Bubbling Cauldron carved into the wood with a gold-like paint that shimmers even in the shadow cast by the building. Glass vials with a wide range of appearances line several shelves, towards the back of the store a couple peruse several colorful powders, divided in separate wooden bowls on the counter. A fair skinned woman, with long, silver straight hair hums to herself as she grinds a greenish paste in a stone bowl._
 
 
 
