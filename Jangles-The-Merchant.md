@@ -1,6 +1,6 @@
 ### Basic Information
-<p> Race: Firbolg </p>
-<p> Gender: Male </p>
+<p> Race: Firbolg
+Gender: Male </p>
 <p> Class: Merchant </p>
 
 **Stats**
