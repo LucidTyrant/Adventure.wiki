@@ -1,7 +1,7 @@
 ### Basic Information
-Race: Firbolg
-Gender: Male
-Class: Merchant
+<p> Race: Firbolg </p>
+<p> Gender: Male </p>
+<p> Class: Merchant </p>
 
 **Stats**
 <p> Str - 8 </p>
