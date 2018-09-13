@@ -4,11 +4,9 @@ Gender: Male
 Class: Merchant
 
 **Stats**
-Str - 8 /n
-Con - 12 /n
-Dex - 10 /n
-Int - 13 /n
-Wis - 17 /n
-Cha - 14 /n
-
-
+<p> Str - 8 </p>
+<p> Con - 12 </p>
+<p> Dex - 10 </p>
+<p> Int - 13 </p>
+<p> Wis - 17 </p>
+<p> Cha - 14 </p>
