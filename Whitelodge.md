@@ -6,9 +6,7 @@ Population: 2,581, Size: 42 acres
 # Blurb
 Whitelodge is built nearby an important tomb or graveyard, and is known for having tough warriors. The ruler is fair and just, respected by the populace.
 
-###  Major Locations
-
-## The Bubbling Cauldron
+### Major Locations
 
 _The single story building is constructed of stone and wood, the a small stairway leads to the front door above which a signs sways. Inscribed upon it is the image of a black pot with green vapors coming from within, several bottles of various colors have also been painted on with the words "The Bubbling Cauldron carved into the wood with a gold-like paint that shimmers even in the shadow cast by the building. Glass vials with a wide range of appearances line several shelves, towards the back of the store a couple peruse several colorful powders, divided in separate wooden bowls on the counter. A fair skinned woman, with long, silver straight hair hums to herself as she grinds a greenish paste in a stone bowl._
 
