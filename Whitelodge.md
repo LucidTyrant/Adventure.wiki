@@ -6,7 +6,7 @@ Population: 2,581, Size: 42 acres
 # Blurb
 Whitelodge is built nearby an important tomb or graveyard, and is known for having tough warriors. The ruler is fair and just, respected by the populace.
 
-### Major Locations
+###  Major Locations
 
 ## The Bubbling Cauldron
 
