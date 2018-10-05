@@ -3,9 +3,11 @@
 <p> Gender: Male </p>
 <p> Class: Priest </p>
 <p> Skills 
-* Medicine +7
-* Persuasion +3
-* Religion +4
+<ul>
+      <li>Medicine +7</li>
+      <li>Persuasion +3</li>
+      <li>Religion +4</li>
+</ul>
 </p>
  
 **Stats**
