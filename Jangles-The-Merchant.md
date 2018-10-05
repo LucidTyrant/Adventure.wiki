@@ -1,10 +1,16 @@
 # Basic Information
-<p> Race: Firbolg </p>
-<p> Gender: Male </p>
-<p> Class: Priest </p>
-<p> Alignment: Neutral Good </p>
-<p> Size: Medium </p>
-<p> Skills 
+Race: Firbolg
+<br>
+Gender: Male
+<br>
+Class: Merchant
+<br>
+Alignment: Neutral Good
+<br>
+Size: Medium
+<br>
+<p>
+ Skills 
 <ul>
       <li> Nature +7 </li>
       <li> Persuasion +3 </li>
