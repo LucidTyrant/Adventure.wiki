@@ -2,6 +2,8 @@
 <p> Race: Firbolg </p>
 <p> Gender: Male </p>
 <p> Class: Priest </p>
+<p> Alignment: Neutral Good </p>
+<p> Size: Medium </p>
 <p> Skills 
 <ul>
       <li>Medicine +7</li>
