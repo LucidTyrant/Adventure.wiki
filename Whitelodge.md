@@ -4,7 +4,7 @@ Population: 2,581, Size: 42 acres
 <p> Demographics: Human (79%), Halfling (9%), Elf (5%), Dwarf (3%), Gnome (2%), Half-Elf (1%), Half-Orc (1%) <\p>
 
 ## Blurb
-Whitelodge is built with a series of  and is known for having tough warriors. The ruler is fair and just, respected by the populace.
+Whitelodge is built with a series of  and is known for having tough warriors. The ruler, Gerard Steelblade, is fair and just, respected by the populace.
 
 # Major Locations
 
