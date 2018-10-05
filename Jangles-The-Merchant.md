@@ -12,7 +12,6 @@
 </ul>
 <p> Passive Perception 11</p>
 
-</ul>
 </p>
  
 # Stats
@@ -30,7 +29,7 @@
 <li> 1d4-1 Healing Potions </li>
 <li> 2d4+2 Random Potions </li>
 <li> 15-20 gp </li>
-
+</ul>
 # Random Potion Chart
 <p>
 Roll a 2d10:
