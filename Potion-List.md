@@ -22,10 +22,11 @@ This contains all non-unique occurring potions, this list should be used to gene
  <br>
  <br>
  Upon consumption the pours begin emitting an oily substance that coats everything that is on the individual, for the duration of one hour the individual has:
-<ul>
- <li> Resistance to bludgeoning damage </li>
- <li> Advantage against being grappled and Disadvantage to grapple </li>
- <li> Able to Squeeze though spaces two size categories smaller than their size </li>
+ <ul>
+  <li> Resistance to bludgeoning damage </li>
+  <li> Advantage against being grappled and Disadvantage to grapple </li>
+  <li> Able to Squeeze though spaces two size categories smaller than their size </li>
+ </ul>
 </p>
 
 # Goodberry Potion 
