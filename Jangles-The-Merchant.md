@@ -35,7 +35,7 @@
 
 # Random Potion Chart:
 <p>
- Roll a 2d10:\n
+ Roll a 2d10:
  <br> 1: Roll again, Jangle's doesn't know what the potion does. Reroll if rolled twice.
  <br> 2-5: Gelatinous Potion
  <br> 6-15: Paralysis Poison
