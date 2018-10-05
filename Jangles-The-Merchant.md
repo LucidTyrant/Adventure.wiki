@@ -43,7 +43,7 @@
  <br> 31-35: Potion of Survival
  <br> 36-65: Goodberry Potion
  <br> 66-80: Potion of Protection
- <br> 81-90: Bed in a Bottle
+ <br> 81-90: <a href="">Bed in a Bottle<a/>
  <br> 90-99: Pick a potion from the <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List">Potion List</a>. Reroll if this is rolled again for inventory.
  <br> 100: Exactly what the players are/might be looking for. <i>What a coincidence!</i>
 </p>
