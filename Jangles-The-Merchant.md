@@ -1,4 +1,4 @@
-### Basic Information
+# Basic Information
 <p> Race: Firbolg </p>
 <p> Gender: Male </p>
 <p> Class: Priest </p>
@@ -15,10 +15,13 @@
 </ul>
 </p>
  
-### Stats
+# Stats
 <p> Str - 10 </p>
 <p> Con - 10 </p>
 <p> Dex - 10 </p>
 <p> Int - 13 </p>
 <p> Wis - 12 </p>
 <p> Cha - 15 </p>
+
+# 
+# Inventory:
