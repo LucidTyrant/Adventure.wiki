@@ -25,9 +25,9 @@
 
 <p> <strong>Spellcasting:</strong> The priest is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). The priest has the following cleric spells prepared:
 <ul>
-<li> Cantrips (at will): light, sacred flame, thaumaturgy </li>
-<li> 1st level (4 slots): cure wounds, guiding bolt, sanctuary </li>
-<li> 2nd level (3 slots): lesser restoration, spiritual weapon </li>
+<li> Cantrips (at will): Light, Mending, Spare the Dying </li>
+<li> 1st level (4 slots): Cure wounds, Detect Magic, Sanctuary </li>
+<li> 2nd level (3 slots): Lesser Restoration, Spiritual Weapon </li>
 <li> 3rd level (2 slots): dispel magic, spirit guardians </li>
 </ul>
 </p>
