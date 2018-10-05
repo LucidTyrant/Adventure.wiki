@@ -37,12 +37,12 @@
 <p>
  Roll a 2d10:
  <br> 1: Roll again, Jangle's doesn't know what the potion does. Reroll if rolled twice.
- <br> 2-5: <a href="">Gelatinous Potion
- <br> 6-15: <a href="">Paralysis Poison
- <br> 16-30: <a href="">Potion of Sobriety
- <br> 31-35: <a href="">Potion of Mercy
- <br> 36-65: <a href="">Goodberry Potion
- <br> 66-80: <a href="">Potion of Protection
+ <br> 2-5: <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List#gelatinous-potion">Gelatinous Potion<a/> 
+ <br> 6-15: <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List#paralysis-poison">Paralysis Poison<a/>
+ <br> 16-30: <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List#sobriety-potion">Potion of Sobriety<a/>
+ <br> 31-35: <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List#mercy-potion">Potion of Mercy<a/>
+ <br> 36-65: <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List#goodberry-potion">Goodberry Potion<a/>
+ <br> 66-80: <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List#protection-potion">Potion of Protection<a/>
  <br> 81-90: <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List#bed-in-a-bottle">Bed in a Bottle<a/>
  <br> 90-99: Pick a potion from the <a href="https://github.com/LucidTyrant/Adventure/wiki/Potion-List">Potion List</a>. Reroll if this is rolled twice for inventory.
  <br> 100: Exactly what the players are/might be looking for. <i>What a coincidence!</i>
