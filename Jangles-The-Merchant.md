@@ -12,7 +12,6 @@
 </ul>
 <p> Passive Perception 11</p>
 
-</p>
  
 # Stats
 <p> Str - 10 </p>
