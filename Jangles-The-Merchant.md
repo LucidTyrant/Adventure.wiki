@@ -14,32 +14,36 @@
 
  
 # Stats
-<p> Str - 10 </p>
-<p> Con - 10 </p>
-<p> Dex - 10 </p>
-<p> Int - 13 </p>
-<p> Wis - 12 </p>
-<p> Cha - 15 </p>
+<p>
+ <br> Str - 10
+ <br> Con - 10
+ <br> Dex - 10
+ <br> Int - 13
+ <br> Wis - 12
+ <br> Cha - 15
+</p>
 
 # Inventory:
 <p>
-<ul>
-<li> 1d10 Lesser Healing Potions </li>
-<li> 1d4-1 Healing Potions </li>
-<li> 2d4+2 Random Potions </li>
-<li> 15-20 gp </li>
-</ul>
-## Random Potion Chart:
+ <ul>
+  <li> 1d10 Lesser Healing Potions </li>
+  <li> 1d4-1 Healing Potions </li>
+  <li> 2d4+2 Random Potions </li>
+  <li> 15-20 gp </li>
+ </ul>
+</p>
+
+# Random Potion Chart:
 <p>
-Roll a 2d10:
-1: Roll again, Jangle's doesn't know what the potion does. Roll again if rolled twice on inventory
-2-5: Gelatinous Potion
-6-15: Paralysis Poison
-16-30: Potion of Sobriety
-31-35: Potion of Survival
-36-65: Goodberry Potion
-66-80: Potion of Protection
-81-90: Bed in a Bottle
-90-99: Pick a potion from the potion list. Reroll if this is rolled again for inventory.
-100: Exactally what the players are/might be looking for. <i>What a coincidence!</i>
+ Roll a 2d10:\n
+ <br> 1: Roll again, Jangle's doesn't know what the potion does. Roll again if rolled twice on inventory
+ <br> 2-5: Gelatinous Potion
+ <br> 6-15: Paralysis Poison
+ <br> 16-30: Potion of Sobriety
+ <br> 31-35: Potion of Survival
+ <br> 36-65: Goodberry Potion
+ <br> 66-80: Potion of Protection
+ <br> 81-90: Bed in a Bottle
+ <br> 90-99: Pick a potion from the potion list. Reroll if this is rolled again for inventory.
+ <br> 100: Exactally what the players are/might be looking for. <i>What a coincidence!</i>
 </p>
