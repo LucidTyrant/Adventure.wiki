@@ -9,7 +9,7 @@
       <li> Nature +7 </li>
       <li> Persuasion +3 </li>
       <li> Religion +2 </li>
-
+</ul>
 <p> Passive Perception 11</p>
 
 </ul>
