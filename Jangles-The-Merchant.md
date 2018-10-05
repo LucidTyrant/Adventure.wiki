@@ -17,3 +17,5 @@
 <p> Int - 13 </p>
 <p> Wis - 16 </p>
 <p> Cha - 13 </p>
+
+**Special Traits**
