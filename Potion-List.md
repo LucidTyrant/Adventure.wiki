@@ -3,18 +3,29 @@ This contains all non-unique occurring potions, this list should be used to gene
 # Bed in a Bottle
 <i>A lavender colored potion sways slowly back and forth and smells of a place of comfort, varying between individuals.</i>
 <p>
- Contains one unit of the potion.
+ Contains one unit.
+ <br>
+ <br>
+ A willing consumer will instantly begin falling into a deep sleep for the entirety of a long rest. While in this sleep very little will wake the consumer, aside from severe conditions. The consumer will recover <u>two</u> levels of exhaustion instead of one, and will not suffer the effects of exhaustion while sleeping armor or poor conditions.
 <br>
 <br>
-A willing consumer will instantly begin falling into a deep sleep for the entirety of a long rest. While in this sleep very little will wake the consumer, aside from severe conditions. The consumer will recover <u>two</u> levels of exhaustion instead of one, and will not suffer the effects of exhaustion while sleeping armor or poor conditions.
-<br>
-<br>
-An unwilling consumer must make a willpower saving throw 15 or lose consciousness. They will gain all the benefits if they complete the long rest and can be awoken by the same means.
-<br>
-Standard Cost: 5 gp
+ An unwilling consumer must make a willpower saving throw 15 or lose consciousness. They will gain all the benefits if they complete the long rest and can be awoken by the same means.
+ <br>
+ <br>
+ Standard Cost: 5 gp
 </p>
 
 # Gelatinous Potion
+<i>A thick, viscous potion that can come in a variety of colors, though primarily found in red, green, or yellow. It jiggles when shaken but liquefies when it comes in contact with air.<i>
+<p>
+ Contains one unit.
+ <br>
+ <br>
+ Upon consumption the pours begin emitting an oily substance that coats everything that is on the individual, for the duration of one hour the individual has:
+<ul>
+ <li> Resistance to bludgeoning damage </li>
+ <li> Advantage against being grappled and Disadvantage to grapple </li>
+ <li> Able to Squeeze though spaces two size categories smaller than their size </li>
 
 # Goodberry Potion 
 
