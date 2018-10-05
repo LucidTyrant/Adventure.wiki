@@ -11,9 +11,15 @@ An unwilling consumer must make a willpower saving throw 15 or lose consciousnes
 <br>
 Standard Cost: 5 gp
 </p>
+
 # Gelatinous Potion
+
 # Goodberry Potion 
+
 # Mercy Potion
+
 # Paralysis Poison
+
 # Protection Potion
+
 # Sobriety Potion
