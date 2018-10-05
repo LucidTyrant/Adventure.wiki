@@ -27,6 +27,9 @@ This contains all non-unique occurring potions, this list should be used to gene
   <li> Advantage against being grappled and Disadvantage to grapple </li>
   <li> Able to Squeeze though spaces two size categories smaller than their size </li>
  </ul>
+ <br>
+ <br>
+ Standard Cost: 20 gp
 </p>
 
 # Goodberry Potion 
