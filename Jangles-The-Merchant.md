@@ -44,6 +44,6 @@
  <br> 36-65: Goodberry Potion
  <br> 66-80: Potion of Protection
  <br> 81-90: Bed in a Bottle
- <br> 90-99: Pick a potion from the [Potion List](https://github.com/LucidTyrant/Adventure/wiki/Jangles-The-Merchant) . Reroll if this is rolled again for inventory.
+ <br> 90-99: Pick a potion from the [Potion List](https://github.com/LucidTyrant/Adventure/wiki/Potion-List) . Reroll if this is rolled again for inventory.
  <br> 100: Exactly what the players are/might be looking for. <i>What a coincidence!</i>
 </p>
