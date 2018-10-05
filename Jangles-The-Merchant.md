@@ -47,4 +47,3 @@
  <br> 90-99: Pick a potion from the [Potion List](https://github.com/LucidTyrant/Adventure/wiki/Potion-List). Reroll if this is rolled again for inventory.
  <br> 100: Exactly what the players are/might be looking for. <i>What a coincidence!</i>
 </p>
-[Potion List](https://github.com/LucidTyrant/Adventure/wiki/Potion-List)
