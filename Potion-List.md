@@ -2,7 +2,6 @@ This contains all non-unique occurring potions, this list should be used to gene
 
 # Bed in a Bottle
 <i>A lavender colored potion sways slowly back and forth and smells of a place of comfort, varying between individuals.</i>
-
 <p>
  Contains one unit of the potion.
 <br>
