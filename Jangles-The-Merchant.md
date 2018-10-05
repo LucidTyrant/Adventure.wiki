@@ -29,7 +29,7 @@
 <li> 2d4+2 Random Potions </li>
 <li> 15-20 gp </li>
 </ul>
-# Random Potion Chart:
+## Random Potion Chart:
 <p>
 Roll a 2d10:
 1: Roll again, Jangle's doesn't know what the potion does. Roll again if rolled twice on inventory
