@@ -6,6 +6,9 @@ Population: 2,581, Size: 42 acres
 ## Blurb
 Whitelodge is built with a series of  and is known for having tough warriors. The ruler, Gerard Steelblade, is fair and just, respected by the populace.
 
+# Description
+
+
 # Major Locations
 
 ## The Bubbling Calderon
