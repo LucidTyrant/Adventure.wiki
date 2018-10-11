@@ -29,6 +29,30 @@ Size: Medium
 </p>
 
 # Inventory:
+## Weapons
+<p>
+ <ul>
+  <li> Club </li>
+  <li> Crossbow, Hand </li>
+  <li> Crossbow, Light </li>
+  <li> Dagger </li>
+  <li> Dart </li>
+  <li> Flail </li>
+  <li> Glaive </li>
+  <li> Greataxe </li>
+  <li> Greatclub </li>
+  <li> Greatsword </li>
+  <li> Handaxe </li>
+  <li> Javelin </li>
+  <li> Lance </li>
+  <li> Longbow </li>
+  <li> Longsword </li>
+  <li> Mace </li>
+  <li> Maul </li>
+  <li> Morningstar </li>
+  <li> Net </li>
+  <li> Quarterstaff </li>
+
 <p>
  <ul>
   <li> Abacus </li>
@@ -56,31 +80,20 @@ Size: Medium
   <li> Clothes, Costume </li>
   <li> Clothes, Fine </li>
   <li> Clothes, Traveler's </li>
-  <li> Club </li>
   <li> Component Pouch </li>
   <li> Crossbow Bolts </li>
-  <li> Crossbow, Hand </li>
-  <li> Crossbow, Light </li>
   <li> Crowbar </li>
   <li> Crystal </li>
-  <li> Dagger </li>
-  <li> Dart </li>
   <li> Dragonchess Set </li>
   <li> Drum </li>
   <li> Dulcimer </li>
   <li> Fishing Tackle </li>
-  <li> Flail </li>
   <li> Flask or Tankard </li>
   <li> Flute </li>
-  <li> Glaive </li>
   <li> Grappling Hook </li>
-  <li> Greataxe </li>
-  <li> Greatclub </li>
-  <li> Greatsword </li>
   <li> Halberd </li>
   <li> Hammer </li>
   <li> Hammer, Sledge </li>
-  <li> Handaxe </li>
   <li> Heward's Handy Haversack </li>
   <li> Hide </li>
   <li> Holy Water (flask) </li>
@@ -89,28 +102,20 @@ Size: Medium
   <li> Hunting Trap </li>
   <li> Ink (1 ounce bottle) </li>
   <li> Ink Pen </li>
-  <li> Javelin </li>
   <li> Jug or Pitcher </li>
   <li> Ladder (10 foot) </li>
   <li> Lantern, Hooded </li>
   <li> Lamp </li>
-  <li> Lance </li>
   <li> Leather </li>
   <li> Light Hammer </li>
   <li> Lock </li>
-  <li> Longbow </li>
-  <li> Longsword </li>
   <li> Lute </li>
   <li> Lyre </li>
-  <li> Mace </li>
   <li> Magnifying Glass </li>
   <li> Manacles </li>
   <li> Mason's Tools </li>
-  <li> Maul </li>
   <li> Mess Kit </li>
   <li> Mirror, Steel </li>
-  <li> Morningstar </li>
-  <li> Net </li>
   <li> Oil (flask) </li>
   <li> Orb </li>
   <li> Padded </li>
@@ -123,7 +128,6 @@ Size: Medium
   <li> Pole (10-foot) </li>
   <li> Pot, Iron </li>
   <li> Pouch </li>
-  <li> Quarterstaff </li>
   <li> Quiver </li>
   <li> Rain Catcher </li>
   <li> Ram, Portable </li>
