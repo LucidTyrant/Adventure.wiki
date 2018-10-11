@@ -52,7 +52,9 @@ Size: Medium
   <li> Morningstar </li>
   <li> Net </li>
   <li> Quarterstaff </li>
-
+ </ul>
+</p>
+## Misc
 <p>
  <ul>
   <li> Abacus </li>
