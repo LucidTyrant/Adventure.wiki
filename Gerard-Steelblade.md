@@ -1,16 +1,30 @@
 # Basic Info
 <p>
-Race: Human
+<b>Race</b>: Human
 <br>
-Gender: Male 
+<b>Gender</b>: Male 
 <br>
-Class: Noble, Ex-Fighter
+<b>Class</b>: Noble, Ex-Fighter
 <br>
-Alignment: Lawful Good 
+<b>Alignment</b>: Lawful Good 
 <br>
-Size: Medium 
+<b>Size</b>: Medium
+<br>
+High Constitution
+<br>
+Low Wisdom
+<br>
+<b>Ideals</b>: Respect, Responsibility
+<br>
+<b>Bond</b>: Protective of his home town, protective of his valuable possession
+<br>
+<b>Flaws</b>: Enjoys indulging in unsavory acts (Drinking, sexual pleasures, brawling)
+<br>
+Possession of forbidden lore?
 
 # Description
 <p>
-<i>A tall man, now slightly slouched whose features appear to have been worn down by the sands of time and battle. Scars riddle his face and his arms</i>
+<i>A tall man, now slightly slouched whose features appear to have been worn down by the sands of time and battle. Scars riddle his face and his arms, though the passion in his eyes burn like that of a young warrior. He has a slightly arrogant air around him, holding himself tall and with confidence when he believes that people are watching him. </i>
 </p>
+
+
