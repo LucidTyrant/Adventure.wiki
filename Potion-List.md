@@ -41,6 +41,7 @@ This contains all non-unique occurring potions, this list should be used to gene
 
  <br>
  <br>
+
 # Mercy Potion
 
 # Paralysis Poison
@@ -48,3 +49,26 @@ This contains all non-unique occurring potions, this list should be used to gene
 # Protection Potion
 
 # Sobriety Potion
+
+
+### Template for adding potion to the list
+<p>
+ <i>Description</i>
+ Contains X unit(s).
+ <br>
+ <br>
+ General Effects of the potion. (See Bed in a Bottle)
+ <br>
+ <br>
+ Special Effects of the potion. (See Bed in a Bottle)
+ <br>
+ <br>
+ Listed Effects of the potion. (See Gelatinous Potion)
+ <ul>
+  <li>
+  <li>
+  <li>
+ <br>
+ <br>
+ Standard Cost:
+</p>
