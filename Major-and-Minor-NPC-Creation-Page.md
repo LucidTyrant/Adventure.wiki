@@ -20,3 +20,4 @@
  <b>Bond</b>:
  
 # Description
+<i>This should be a general visual description of the individual immediately noticeable by the party.</i>
