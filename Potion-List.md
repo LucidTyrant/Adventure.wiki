@@ -33,7 +33,14 @@ This contains all non-unique occurring potions, this list should be used to gene
 </p>
 
 # Goodberry Potion 
+<i>Several berries, in various shades of light reds and blue, and sealed in a syrup. The mouth of the container is wide enough that you would be able to get one or two out at a time with ease.</i>
+<p>
+ Contains 1d10 uses.
+ <br>
+ <br>
 
+ <br>
+ <br>
 # Mercy Potion
 
 # Paralysis Poison
