@@ -12,7 +12,7 @@ This contains all non-unique occurring potions, this list should be used to gene
  An unwilling consumer must make a willpower saving throw 15 or lose consciousness. They will gain all the benefits if they complete the long rest and can be awoken by the same means.
  <br>
  <br>
- Standard Cost: 5 gp
+ Standard Cost: 50 gp
 </p>
 
 # Gelatinous Potion
@@ -29,7 +29,7 @@ This contains all non-unique occurring potions, this list should be used to gene
  </ul>
  <br>
  <br>
- Standard Cost: 20 gp
+ Standard Cost: 75 gp
 </p>
 
 # Goodberry Potion 
@@ -45,8 +45,21 @@ This contains all non-unique occurring potions, this list should be used to gene
 <p>
 
 # Mercy Potion
+<p>
+ <i>An almost clear vial that emits small sparkles when shaken to any degree, removing the cork allows anyone that listens closely a soft voice giving off a melodious hum.</i>
+ <br>
+ <br>
+ Contains 1 unit.
+ <br>
+ <br>
+ For eight hours after consuming the potion the player will have advantage when making death saving throws or stabilizing another individual. The effect dissipates afterwards, whether it was successful or not.
+ <br>
+ <br>
+ Standard Cost: 30 gp
+</p>
 
 # Paralysis Poison
+
 
 # Protection Potion
 
