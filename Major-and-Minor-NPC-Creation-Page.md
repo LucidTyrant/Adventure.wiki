@@ -11,9 +11,9 @@
  <br>
  <b>Size:<b>
  <br>
- <b>High Stat<b>
+ High (Stat)
  <br>
- <b>Low Stat<b>
+ Low (Stat)
  <br>
  <b>Ideals:<b>
  <br>
