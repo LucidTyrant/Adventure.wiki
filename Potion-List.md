@@ -1,8 +1,8 @@
 This contains all non-unique occurring potions, this list should be used to generate inventory for creatures that may produce and/or sell potions. The creature's personality and environment should be taken into account when selecting potions.
 
 # Bed in a Bottle
-<i>A lavender colored potion sways slowly back and forth and smells of a place of comfort, varying between individuals.</i>
 <p>
+ <i>A lavender colored potion sways slowly back and forth and smells of a place of comfort, varying between individuals.</i>
  Contains one unit.
  <br>
  <br>
@@ -16,8 +16,8 @@ This contains all non-unique occurring potions, this list should be used to gene
 </p>
 
 # Gelatinous Potion
-<i>A thick, viscous potion that can come in a variety of colors, though primarily found in red, green, or yellow. It jiggles when shaken but liquefies when it comes in contact with air.<i>
 <p>
+ <i>A thick, viscous potion that can come in a variety of colors, though primarily found in red, green, or yellow. It jiggles when shaken but liquefies when it comes in contact with air.<i>
  Contains one unit.
  <br>
  <br>
@@ -33,15 +33,16 @@ This contains all non-unique occurring potions, this list should be used to gene
 </p>
 
 # Goodberry Potion 
-<i>Several berries, in various shades of light reds and blue, and sealed in a syrup. The mouth of the container is wide enough that you would be able to get one or two out at a time with ease.</i>
 <p>
+ <i>Several berries, in various shades of light reds and blue, and sealed in a syrup. The mouth of the container is wide enough that you would be able to get one or two out at a time with ease.</i>
  Contains 1d10 uses.
  <br>
  <br>
-
+ The potion functions as a permanent Goodberry Spell, restoring 1 hit point and providing enough nourishment to sustain a creature for a day. 
  <br>
  <br>
-
+ Standard Cost: 5 gp per berry
+<p>
 # Mercy Potion
 
 # Paralysis Poison
@@ -51,9 +52,11 @@ This contains all non-unique occurring potions, this list should be used to gene
 # Sobriety Potion
 
 
-### Template for adding potion to the list
+# Template for adding potion to the list
 <p>
  <i>Description</i>
+ <br>
+ <br>
  Contains X unit(s).
  <br>
  <br>
