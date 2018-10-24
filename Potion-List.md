@@ -3,6 +3,8 @@ This contains all non-unique occurring potions, this list should be used to gene
 # Bed in a Bottle
 <p>
  <i>A lavender colored potion sways slowly back and forth and smells of a place of comfort, varying between individuals.</i>
+ <br>
+ <br>
  Contains one unit.
  <br>
  <br>
@@ -18,6 +20,8 @@ This contains all non-unique occurring potions, this list should be used to gene
 # Gelatinous Potion
 <p>
  <i>A thick, viscous potion that can come in a variety of colors, though primarily found in red, green, or yellow. It jiggles when shaken but liquefies when it comes in contact with air.</i>
+ <br>
+ <br>
  Contains one unit.
  <br>
  <br>
@@ -35,6 +39,8 @@ This contains all non-unique occurring potions, this list should be used to gene
 # Goodberry Potion 
 <p>
  <i>Several berries, in various shades of light reds and blue, and sealed in a syrup. The mouth of the container is wide enough that you would be able to get one or two out at a time with ease.</i>
+ <br>
+ <br>
  Contains 1d10 uses.
  <br>
  <br>
