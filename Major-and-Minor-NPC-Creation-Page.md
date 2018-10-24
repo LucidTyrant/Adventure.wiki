@@ -25,20 +25,17 @@
 
 # Minor NPC Dump
 <p>Contained is a living list of limited and simple NPCs.
- <li>
-  <ul> Aria, Human Commoner, obsessed with adventure though is too afraid to go
-
-  <ul> Belford, Human Guard, grouchy senior town guard who has no time for adventurers
-
-  <ul> Xan'Embar, Any Race Witch, relinquished their former self to become a servant to an unknown force
-
-  <ul> 
-  <ul> 
-  <ul> 
-  <ul> 
-  <ul> 
-  <ul> 
-  <ul> 
-  <ul> 
-  <ul> 
-<li>
+ <ul>
+  <li> Aria, Human Commoner, obsessed with adventure though is too afraid to go
+  <li> Belford, Human Guard, grouchy senior town guard who has no time for adventurers
+  <li> Xan'Embar, Any Race Witch, relinquished their former self to become a servant to an unknown force
+  <li> 
+  <li> 
+  <li> 
+  <li> 
+  <li> 
+  <li> 
+  <li> 
+  <li> 
+  <li> 
+<ul>
