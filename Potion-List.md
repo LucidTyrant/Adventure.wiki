@@ -18,7 +18,7 @@ This contains all non-unique occurring potions, this list should be used to gene
 # Gelatinous Potion
 <p>
  <i>A thick, viscous potion that can come in a variety of colors, though primarily found in red, green, or yellow. It jiggles when shaken but liquefies when it comes in contact with air.<i>
- Contains one unit.
+ Contains one unit.</i>
  <br>
  <br>
  Upon consumption the pours begin emitting an oily substance that coats everything that is on the individual, for the duration of one hour the individual has:
