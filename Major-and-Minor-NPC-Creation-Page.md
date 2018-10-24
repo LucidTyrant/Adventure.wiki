@@ -24,11 +24,14 @@
 
 
 # Minor NPC Dump
+
+## NPC Usable
 <p>Contained is a living list of limited and simple NPCs.
  <ul>
-  <li> Aria, Human Commoner, obsessed with adventure though is too afraid to go
-  <li> Belford, Human Guard, grouchy senior town guard who has no time for adventurers
-  <li> Xan'Embar, Any Race Witch, relinquished their former self to become a servant to an unknown force
+  <li> Aria, Human Female Commoner, obsessed with adventure though is too afraid to go
+  <li> Belford, Human Male Guard, grouchy senior town guard who has no time for adventurers
+  <li> Xan'Embar, Any Race M/F Witch, relinquished their former self to become a servant to an unknown force
+  <li> Bijillin, Gnome M/F Commoner, has joined several crafting guilds and, though skilled, hasn't found a job they enjoy
   <li> 
   <li> 
   <li> 
@@ -37,5 +40,11 @@
   <li> 
   <li> 
   <li> 
-  <li> 
+ </ul>
+</p>
+
+## NPC Used
+<p>Contained is a list of dead or gone simple NPCs.</p>
 <ul>
+
+</ul>
