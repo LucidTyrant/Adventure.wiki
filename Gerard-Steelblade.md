@@ -25,6 +25,7 @@ Possession of forbidden lore?
 # Description
 <p>
 <i>A tall man, now slightly slouched whose features appear to have been worn down by the sands of time and battle. Scars riddle his face and his arms, though the passion in his eyes burn like that of a young warrior. He has a slightly arrogant air around him, holding himself tall and with confidence when he believes that people are watching him. </i>
+
 </p>
 
 
