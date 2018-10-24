@@ -1,12 +1,22 @@
 # Basic Info
-Race: 
-Gender: 
-Class: 
-Alignment: 
-Size: 
-High Stat
-Low Stat
-Ideals: 
-Bond:
+<p>
+ <br>
+ Race: 
+ <br>
+ Gender: 
+ <br>
+ Class: 
+ <br>
+ Alignment: 
+ <br>
+ Size: 
+ <br>
+ High Stat
+ <br>
+ Low Stat
+ <br>
+ Ideals: 
+ <br>
+ Bond:
  
 # Description
