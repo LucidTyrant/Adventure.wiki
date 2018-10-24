@@ -65,12 +65,57 @@ This contains all non-unique occurring potions, this list should be used to gene
 </p>
 
 # Paralysis Poison
-
+<p>
+ <i>A viscous yellow fluid fills the container, it smells of plant matter and attempting to pour it out takes quite a while.</i>
+ <br>
+ <br>
+ Contains 3 unit(s).
+ <br>
+ <br>
+ One use can be applied to a single piercing or slashing weapon, or up to 3 pieces of ammunition.
+ <br>
+ <br>
+ Creatures being that take damage from piercing or slashing must make a DC 15 Constitution Saving Throw or be paralyzed for (1d4-Constitution Modifier)  turns, 
+ <br>
+ <br>
+ Listed Effects of the potion. (See Gelatinous Potion)
+ <ul>
+  <li>
+  <li>
+  <li>
+ <br>
+ <br>
+ Standard Cost:
+</p>
 
 # Protection Potion
 
 # Sobriety Potion
 
+# Torpor Poison
+
+<p>
+ <i>Description.</i>
+ <br>
+ <br>
+ Contains 3 unit(s).
+ <br>
+ <br>
+ A use can be placed into a food or drink, giving whatever it was applied to a bitter taste. Forcing a creature consume the entire potion will increase the potency of the potion.
+ <br>
+ <br>
+ A DC 15 for Nature or Medicine can be made to determine that a meal had been poisoned, less than 10 results in the creature having no suspicion of the meal they are consuming, preparing the meal or taking 1 minute to apply the poison to the meal will raise the DC to 20.
+ <br>
+ <br>
+ Listed Effects of the potion. (See Gelatinous Potion)
+ <ul>
+  <li>
+  <li>
+  <li>
+ <br>
+ <br>
+ Standard Cost:
+</p>
 
 # Template for adding potion to the list
 <p>
