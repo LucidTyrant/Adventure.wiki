@@ -58,7 +58,7 @@ This contains all non-unique occurring potions, this list should be used to gene
  Contains 1 unit.
  <br>
  <br>
- For eight hours after consuming the potion the player will have advantage when making death saving throws or stabilizing another individual. The effect dissipates afterwards, whether it was successful or not.
+ For eight hours after consuming the potion the player will have advantage when making death saving throws until stable or stabilizing another individual. The effect dissipates afterwards, whether it was successful or not.
  <br>
  <br>
  Standard Cost: 30 gp
