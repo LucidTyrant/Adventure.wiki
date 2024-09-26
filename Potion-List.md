@@ -75,7 +75,7 @@ This contains all non-unique occurring potions, this list should be used to gene
  One use can be applied to a single piercing or slashing weapon, or up to 3 pieces of ammunition.
  <br>
  <br>
- Creatures being that take damage from piercing or slashing must make a DC 15 Constitution Saving Throw or be paralyzed for (1d4-Constitution Modifier)  turns, 
+ Creatures being that take damage from piercing or slashing must make a DC 15 Constitution Saving Throw or be paralyzed for (1d4-Constitution Modifier)  turns, minimum one turn.
  <br>
  <br>
  Listed Effects of the potion. (See Gelatinous Potion)
